@@ -1,0 +1,104 @@
+*{
+    padding: 5px;
+    margin: 0;
+    box-sizing: border-box;
+            font-family: 'Geologica', sans-serif;
+
+    align-items: flex-start;
+        
+}
+section{
+    background-color: #000;
+}
+.navbar{
+    margin-top: 10px;
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    
+}
+
+.rightnavbar {
+    display: flex;
+    flex-direction: row; 
+    align-items: center;
+    padding-right:20px;
+}
+.language{
+    color: white;
+   border:white solid 1px;
+    background-color: transparent;
+    border-radius: 7%;
+}
+.signinbutton{
+    background-color:#C11119;
+    color: white;
+    border:none;
+    padding: 10px 20px;
+    border-radius: 7px;
+}
+.headers{
+    margin-top: 200px;
+    color: white;
+}
+.headers , .subheaders{
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:space-around;
+    
+}
+.emailinput{
+    display: flex;          
+    justify-content: center;
+    align-items: center;    
+    gap: 8px;               
+    margin-top: 15px; 
+    opacity: 0.8;
+}
+.emailinput input{
+
+    height: 50px;
+    border-radius: 7px;
+    border: none;
+    width: 350px;
+}
+ .emailinput button{
+    height: 50px;
+    border-radius: 7px;
+    border: none;
+    width: 125px;
+    
+ }
+
+
+
+
+
+
+.trending-grid {
+  display: flex;
+  flex-wrap: wrap;       
+  justify-content:space-evenly; 
+  background-color: #000;
+  width: 100%;
+  
+}
+
+.trending-card { 
+  width: 180px;  
+  height: 250px;
+
+}
+
+.poster-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  border-radius: 8px; 
+}
+
